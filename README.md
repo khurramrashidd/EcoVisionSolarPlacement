@@ -1,5 +1,8 @@
 # 🌞 EcoVision – AI-Powered Solar Placement Optimization System
 
+**Live demo:** https://ecovisionsolarplacement.onrender.com (free Render plan, so the first load can take about a minute)
+
+
 EcoVision is an AI-driven web application designed to optimize rooftop solar panel installations using Computer Vision, Solar Positioning Algorithms, and Generative AI.
 
 The platform analyzes rooftop images to detect obstructions, calculates available installation area, determines optimal solar panel orientation, and generates intelligent energy recommendations.
